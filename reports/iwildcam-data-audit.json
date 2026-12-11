@@ -1,0 +1,1385 @@
+{
+  "metadata_images": 203029,
+  "archive_images_absent_from_metadata": 14611,
+  "labels_used": 182,
+  "first_frame": "2013-01-01T18:26:53",
+  "last_frame": "2015-11-12T04:49:18",
+  "by_split": {
+    "id_test": {
+      "images": 8154,
+      "cameras": 164
+    },
+    "id_val": {
+      "images": 7314,
+      "cameras": 146
+    },
+    "test": {
+      "images": 42791,
+      "cameras": 48
+    },
+    "train": {
+      "images": 129809,
+      "cameras": 243
+    },
+    "val": {
+      "images": 14961,
+      "cameras": 32
+    }
+  },
+  "archive_sha256": "05c872f46eee44315f79bc90f4098c69ae3799a2b95116db02292ea1b4e370d2",
+  "archive_images": 217640,
+  "total_series": 36484,
+  "series_by_split": {
+    "id_test": 1474,
+    "id_val": 1352,
+    "test": 7016,
+    "train": 24109,
+    "val": 2533
+  },
+  "categories": 206,
+  "empty_category_rows": [
+    {
+      "y": "0",
+      "category_id": "0",
+      "name": "empty"
+    }
+  ],
+  "camera_selection": {
+    "early_days": 30,
+    "min_early_series": 40,
+    "min_later_series": 100,
+    "label_free_candidates": {
+      "val": {
+        "eligible": 2,
+        "too_few_early": 20,
+        "too_few_later": 29,
+        "cameras_with_boundary_crossings": 0,
+        "cameras": [
+          {
+            "camera": "108",
+            "first_frame": "2015-02-11T12:57:12",
+            "cutoff": "2015-03-13T12:57:12",
+            "early_series": 15,
+            "later_series": 0,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "114",
+            "first_frame": "2013-06-08T13:31:24",
+            "cutoff": "2013-07-08T13:31:24",
+            "early_series": 13,
+            "later_series": 18,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "134",
+            "first_frame": "2013-01-01T18:26:53",
+            "cutoff": "2013-01-31T18:26:53",
+            "early_series": 18,
+            "later_series": 0,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "136",
+            "first_frame": "2013-02-20T08:55:50",
+            "cutoff": "2013-03-22T08:55:50",
+            "early_series": 20,
+            "later_series": 0,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "143",
+            "first_frame": "2013-05-25T14:16:24",
+            "cutoff": "2013-06-24T14:16:24",
+            "early_series": 103,
+            "later_series": 31,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "153",
+            "first_frame": "2013-01-22T14:35:54",
+            "cutoff": "2013-02-21T14:35:54",
+            "early_series": 56,
+            "later_series": 17,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "154",
+            "first_frame": "2015-02-01T07:40:03",
+            "cutoff": "2015-03-03T07:40:03",
+            "early_series": 44,
+            "later_series": 0,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "171",
+            "first_frame": "2015-02-01T15:07:00",
+            "cutoff": "2015-03-03T15:07:00",
+            "early_series": 100,
+            "later_series": 0,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "175",
+            "first_frame": "2013-07-23T07:11:01",
+            "cutoff": "2013-08-22T07:11:01",
+            "early_series": 16,
+            "later_series": 6,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "183",
+            "first_frame": "2015-02-03T23:20:45",
+            "cutoff": "2015-03-05T23:20:45",
+            "early_series": 25,
+            "later_series": 0,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "211",
+            "first_frame": "2013-02-18T18:28:55",
+            "cutoff": "2013-03-20T18:28:55",
+            "early_series": 59,
+            "later_series": 0,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "217",
+            "first_frame": "2013-09-04T14:04:04",
+            "cutoff": "2013-10-04T14:04:04",
+            "early_series": 54,
+            "later_series": 36,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "22",
+            "first_frame": "2013-01-25T15:34:13",
+            "cutoff": "2013-02-24T15:34:13",
+            "early_series": 18,
+            "later_series": 43,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "224",
+            "first_frame": "2013-02-01T23:12:47",
+            "cutoff": "2013-03-03T23:12:47",
+            "early_series": 17,
+            "later_series": 30,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "239",
+            "first_frame": "2013-02-03T12:41:03",
+            "cutoff": "2013-03-05T12:41:03",
+            "early_series": 80,
+            "later_series": 6,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "260",
+            "first_frame": "2013-04-18T06:24:43",
+            "cutoff": "2013-05-18T06:24:43",
+            "early_series": 25,
+            "later_series": 212,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "261",
+            "first_frame": "2013-04-19T17:40:00",
+            "cutoff": "2013-05-19T17:40:00",
+            "early_series": 4,
+            "later_series": 0,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "267",
+            "first_frame": "2013-04-09T14:20:05",
+            "cutoff": "2013-05-09T14:20:05",
+            "early_series": 17,
+            "later_series": 44,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "269",
+            "first_frame": "2013-02-04T14:44:26",
+            "cutoff": "2013-03-06T14:44:26",
+            "early_series": 60,
+            "later_series": 10,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "27",
+            "first_frame": "2013-04-22T04:24:44",
+            "cutoff": "2013-05-22T04:24:44",
+            "early_series": 44,
+            "later_series": 69,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "273",
+            "first_frame": "2013-01-25T12:54:56",
+            "cutoff": "2013-02-24T12:54:56",
+            "early_series": 26,
+            "later_series": 11,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "275",
+            "first_frame": "2013-01-18T20:04:39",
+            "cutoff": "2013-02-17T20:04:39",
+            "early_series": 38,
+            "later_series": 0,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "279",
+            "first_frame": "2013-05-26T20:32:48",
+            "cutoff": "2013-06-25T20:32:48",
+            "early_series": 34,
+            "later_series": 33,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "3",
+            "first_frame": "2013-04-14T04:19:04",
+            "cutoff": "2013-05-14T04:19:04",
+            "early_series": 19,
+            "later_series": 86,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "306",
+            "first_frame": "2013-06-03T12:38:24",
+            "cutoff": "2013-07-03T12:38:24",
+            "early_series": 17,
+            "later_series": 8,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "309",
+            "first_frame": "2013-04-13T15:53:47",
+            "cutoff": "2013-05-13T15:53:47",
+            "early_series": 91,
+            "later_series": 264,
+            "crossing_series": 0,
+            "eligible": true
+          },
+          {
+            "camera": "320",
+            "first_frame": "2013-04-14T05:35:31",
+            "cutoff": "2013-05-14T05:35:31",
+            "early_series": 29,
+            "later_series": 85,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "40",
+            "first_frame": "2013-06-12T16:10:51",
+            "cutoff": "2013-07-12T16:10:51",
+            "early_series": 12,
+            "later_series": 4,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "57",
+            "first_frame": "2013-04-11T18:20:24",
+            "cutoff": "2013-05-11T18:20:24",
+            "early_series": 54,
+            "later_series": 143,
+            "crossing_series": 0,
+            "eligible": true
+          },
+          {
+            "camera": "66",
+            "first_frame": "2013-07-21T13:06:05",
+            "cutoff": "2013-08-20T13:06:05",
+            "early_series": 54,
+            "later_series": 87,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "79",
+            "first_frame": "2013-04-21T10:30:49",
+            "cutoff": "2013-05-21T10:30:49",
+            "early_series": 1,
+            "later_series": 98,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "81",
+            "first_frame": "2013-09-28T14:51:03",
+            "cutoff": "2013-10-28T14:51:03",
+            "early_series": 1,
+            "later_series": 28,
+            "crossing_series": 0,
+            "eligible": false
+          }
+        ]
+      },
+      "test": {
+        "eligible": 7,
+        "too_few_early": 26,
+        "too_few_later": 40,
+        "cameras_with_boundary_crossings": 0,
+        "cameras": [
+          {
+            "camera": "101",
+            "first_frame": "2013-04-16T05:03:15",
+            "cutoff": "2013-05-16T05:03:15",
+            "early_series": 165,
+            "later_series": 274,
+            "crossing_series": 0,
+            "eligible": true
+          },
+          {
+            "camera": "104",
+            "first_frame": "2015-02-04T00:22:30",
+            "cutoff": "2015-03-06T00:22:30",
+            "early_series": 23,
+            "later_series": 0,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "115",
+            "first_frame": "2015-02-02T06:35:46",
+            "cutoff": "2015-03-04T06:35:46",
+            "early_series": 30,
+            "later_series": 0,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "120",
+            "first_frame": "2013-04-19T04:08:55",
+            "cutoff": "2013-05-19T04:08:55",
+            "early_series": 86,
+            "later_series": 291,
+            "crossing_series": 0,
+            "eligible": true
+          },
+          {
+            "camera": "125",
+            "first_frame": "2015-02-02T11:54:22",
+            "cutoff": "2015-03-04T11:54:22",
+            "early_series": 68,
+            "later_series": 0,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "127",
+            "first_frame": "2013-07-26T07:17:04",
+            "cutoff": "2013-08-25T07:17:04",
+            "early_series": 14,
+            "later_series": 31,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "146",
+            "first_frame": "2013-02-12T11:11:02",
+            "cutoff": "2013-03-14T11:11:02",
+            "early_series": 27,
+            "later_series": 0,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "156",
+            "first_frame": "2014-06-04T16:33:04",
+            "cutoff": "2014-07-04T16:33:04",
+            "early_series": 74,
+            "later_series": 0,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "163",
+            "first_frame": "2015-02-01T16:20:05",
+            "cutoff": "2015-03-03T16:20:05",
+            "early_series": 86,
+            "later_series": 0,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "169",
+            "first_frame": "2013-01-19T18:09:14",
+            "cutoff": "2013-02-18T18:09:14",
+            "early_series": 34,
+            "later_series": 0,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "176",
+            "first_frame": "2013-04-17T03:48:00",
+            "cutoff": "2013-05-17T03:48:00",
+            "early_series": 10,
+            "later_series": 0,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "184",
+            "first_frame": "2015-02-01T11:05:46",
+            "cutoff": "2015-03-03T11:05:46",
+            "early_series": 31,
+            "later_series": 0,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "187",
+            "first_frame": "2013-01-17T08:30:51",
+            "cutoff": "2013-02-16T08:30:51",
+            "early_series": 203,
+            "later_series": 1529,
+            "crossing_series": 0,
+            "eligible": true
+          },
+          {
+            "camera": "188",
+            "first_frame": "2013-01-28T14:54:11",
+            "cutoff": "2013-02-27T14:54:11",
+            "early_series": 169,
+            "later_series": 367,
+            "crossing_series": 0,
+            "eligible": true
+          },
+          {
+            "camera": "191",
+            "first_frame": "2013-05-26T17:10:30",
+            "cutoff": "2013-06-25T17:10:30",
+            "early_series": 34,
+            "later_series": 18,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "193",
+            "first_frame": "2013-04-17T01:28:00",
+            "cutoff": "2013-05-17T01:28:00",
+            "early_series": 23,
+            "later_series": 0,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "207",
+            "first_frame": "2013-04-25T22:31:00",
+            "cutoff": "2013-05-25T22:31:00",
+            "early_series": 3,
+            "later_series": 0,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "21",
+            "first_frame": "2013-04-21T11:44:00",
+            "cutoff": "2013-05-21T11:44:00",
+            "early_series": 7,
+            "later_series": 0,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "237",
+            "first_frame": "2013-09-09T13:42:01",
+            "cutoff": "2013-10-09T13:42:01",
+            "early_series": 5,
+            "later_series": 12,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "24",
+            "first_frame": "2015-02-02T03:02:39",
+            "cutoff": "2015-03-04T03:02:39",
+            "early_series": 64,
+            "later_series": 0,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "240",
+            "first_frame": "2013-04-13T05:28:00",
+            "cutoff": "2013-05-13T05:28:00",
+            "early_series": 9,
+            "later_series": 29,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "241",
+            "first_frame": "2013-02-18T22:34:50",
+            "cutoff": "2013-03-20T22:34:50",
+            "early_series": 10,
+            "later_series": 0,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "245",
+            "first_frame": "2013-01-21T08:54:35",
+            "cutoff": "2013-02-20T08:54:35",
+            "early_series": 36,
+            "later_series": 143,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "263",
+            "first_frame": "2013-06-09T15:35:02",
+            "cutoff": "2013-07-09T15:35:02",
+            "early_series": 27,
+            "later_series": 4,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "268",
+            "first_frame": "2013-02-08T14:25:51",
+            "cutoff": "2013-03-10T14:25:51",
+            "early_series": 12,
+            "later_series": 3,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "270",
+            "first_frame": "2013-04-12T16:27:15",
+            "cutoff": "2013-05-12T16:27:15",
+            "early_series": 178,
+            "later_series": 284,
+            "crossing_series": 0,
+            "eligible": true
+          },
+          {
+            "camera": "280",
+            "first_frame": "2013-02-18T23:46:13",
+            "cutoff": "2013-03-20T23:46:13",
+            "early_series": 2,
+            "later_series": 0,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "282",
+            "first_frame": "2015-02-08T15:11:25",
+            "cutoff": "2015-03-10T15:11:25",
+            "early_series": 3,
+            "later_series": 0,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "287",
+            "first_frame": "2013-01-17T16:17:38",
+            "cutoff": "2013-02-16T16:17:38",
+            "early_series": 145,
+            "later_series": 0,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "288",
+            "first_frame": "2013-02-19T09:59:36",
+            "cutoff": "2013-03-21T09:59:36",
+            "early_series": 935,
+            "later_series": 0,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "289",
+            "first_frame": "2013-04-21T06:32:28",
+            "cutoff": "2013-05-21T06:32:28",
+            "early_series": 47,
+            "later_series": 59,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "29",
+            "first_frame": "2013-04-12T00:20:00",
+            "cutoff": "2013-05-12T00:20:00",
+            "early_series": 4,
+            "later_series": 19,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "301",
+            "first_frame": "2013-04-14T09:44:20",
+            "cutoff": "2013-05-14T09:44:20",
+            "early_series": 96,
+            "later_series": 157,
+            "crossing_series": 0,
+            "eligible": true
+          },
+          {
+            "camera": "302",
+            "first_frame": "2013-02-20T12:41:48",
+            "cutoff": "2013-03-22T12:41:48",
+            "early_series": 8,
+            "later_series": 0,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "311",
+            "first_frame": "2013-04-18T05:40:10",
+            "cutoff": "2013-05-18T05:40:10",
+            "early_series": 77,
+            "later_series": 186,
+            "crossing_series": 0,
+            "eligible": true
+          },
+          {
+            "camera": "315",
+            "first_frame": "2015-02-03T14:08:37",
+            "cutoff": "2015-03-05T14:08:37",
+            "early_series": 15,
+            "later_series": 0,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "49",
+            "first_frame": "2013-06-02T04:19:54",
+            "cutoff": "2013-07-02T04:19:54",
+            "early_series": 47,
+            "later_series": 37,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "56",
+            "first_frame": "2013-01-17T14:35:24",
+            "cutoff": "2013-02-16T14:35:24",
+            "early_series": 59,
+            "later_series": 0,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "58",
+            "first_frame": "2013-07-25T13:35:03",
+            "cutoff": "2013-08-24T13:35:03",
+            "early_series": 61,
+            "later_series": 16,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "59",
+            "first_frame": "2013-02-05T12:17:20",
+            "cutoff": "2013-03-07T12:17:20",
+            "early_series": 68,
+            "later_series": 31,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "62",
+            "first_frame": "2013-01-26T11:09:19",
+            "cutoff": "2013-02-25T11:09:19",
+            "early_series": 15,
+            "later_series": 7,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "69",
+            "first_frame": "2013-02-04T14:16:08",
+            "cutoff": "2013-03-06T14:16:08",
+            "early_series": 80,
+            "later_series": 19,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "7",
+            "first_frame": "2013-05-30T11:06:04",
+            "cutoff": "2013-06-29T11:06:04",
+            "early_series": 8,
+            "later_series": 7,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "73",
+            "first_frame": "2013-01-16T17:42:14",
+            "cutoff": "2013-02-15T17:42:14",
+            "early_series": 147,
+            "later_series": 0,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "76",
+            "first_frame": "2013-01-26T23:57:40",
+            "cutoff": "2013-02-25T23:57:40",
+            "early_series": 6,
+            "later_series": 0,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "78",
+            "first_frame": "2015-02-01T06:51:55",
+            "cutoff": "2015-03-03T06:51:55",
+            "early_series": 72,
+            "later_series": 0,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "86",
+            "first_frame": "2013-02-20T19:10:00",
+            "cutoff": "2013-03-22T19:10:00",
+            "early_series": 19,
+            "later_series": 0,
+            "crossing_series": 0,
+            "eligible": false
+          },
+          {
+            "camera": "95",
+            "first_frame": "2013-07-23T08:03:02",
+            "cutoff": "2013-08-22T08:03:02",
+            "early_series": 104,
+            "later_series": 47,
+            "crossing_series": 0,
+            "eligible": false
+          }
+        ]
+      }
+    },
+    "eligible_by_alternative_window_days": {
+      "15": {
+        "val": 1,
+        "test": 5
+      },
+      "60": {
+        "val": 2,
+        "test": 3
+      }
+    }
+  },
+  "fixed_early_series_selection": {
+    "requested_early_series": 40,
+    "later_series_minimums": [
+      50,
+      100
+    ],
+    "label_free_candidates": {
+      "val": {
+        "eligible_by_minimum": {
+          "50": 10,
+          "100": 4
+        },
+        "cameras": [
+          {
+            "camera": "108",
+            "early_series": 15,
+            "early_last_frame": "2015-02-22T12:26:17",
+            "later_series": 0,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "114",
+            "early_series": 31,
+            "early_last_frame": "2013-07-27T13:47:45",
+            "later_series": 0,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "134",
+            "early_series": 18,
+            "early_last_frame": "2013-01-13T23:45:46",
+            "later_series": 0,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "136",
+            "early_series": 20,
+            "early_last_frame": "2013-03-11T09:11:31",
+            "later_series": 0,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "143",
+            "early_series": 40,
+            "early_last_frame": "2013-05-29T13:11:56",
+            "later_series": 94,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "153",
+            "early_series": 40,
+            "early_last_frame": "2013-02-09T00:24:52",
+            "later_series": 33,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "154",
+            "early_series": 40,
+            "early_last_frame": "2015-02-20T11:36:32",
+            "later_series": 4,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "171",
+            "early_series": 40,
+            "early_last_frame": "2015-02-15T06:35:55",
+            "later_series": 60,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "175",
+            "early_series": 22,
+            "early_last_frame": "2014-07-05T09:24:01",
+            "later_series": 0,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "183",
+            "early_series": 25,
+            "early_last_frame": "2015-02-25T22:21:00",
+            "later_series": 0,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "211",
+            "early_series": 40,
+            "early_last_frame": "2013-03-03T17:33:22",
+            "later_series": 19,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "217",
+            "early_series": 40,
+            "early_last_frame": "2013-10-03T09:37:00",
+            "later_series": 49,
+            "excluded_at_boundary": 1
+          },
+          {
+            "camera": "22",
+            "early_series": 40,
+            "early_last_frame": "2013-03-16T13:16:02",
+            "later_series": 21,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "224",
+            "early_series": 40,
+            "early_last_frame": "2013-03-27T12:01:24",
+            "later_series": 7,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "239",
+            "early_series": 40,
+            "early_last_frame": "2013-02-08T19:34:36",
+            "later_series": 45,
+            "excluded_at_boundary": 1
+          },
+          {
+            "camera": "260",
+            "early_series": 40,
+            "early_last_frame": "2013-05-23T18:10:48",
+            "later_series": 197,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "261",
+            "early_series": 4,
+            "early_last_frame": "2013-04-24T11:32:00",
+            "later_series": 0,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "267",
+            "early_series": 40,
+            "early_last_frame": "2013-06-29T13:17:40",
+            "later_series": 21,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "269",
+            "early_series": 40,
+            "early_last_frame": "2013-02-14T13:16:54",
+            "later_series": 30,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "27",
+            "early_series": 40,
+            "early_last_frame": "2013-05-20T23:39:38",
+            "later_series": 73,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "273",
+            "early_series": 37,
+            "early_last_frame": "2013-03-16T08:08:14",
+            "later_series": 0,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "275",
+            "early_series": 38,
+            "early_last_frame": "2013-02-08T21:37:26",
+            "later_series": 0,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "279",
+            "early_series": 40,
+            "early_last_frame": "2013-06-30T17:51:58",
+            "later_series": 27,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "3",
+            "early_series": 40,
+            "early_last_frame": "2013-06-05T00:57:22",
+            "later_series": 64,
+            "excluded_at_boundary": 1
+          },
+          {
+            "camera": "306",
+            "early_series": 25,
+            "early_last_frame": "2013-07-19T07:34:10",
+            "later_series": 0,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "309",
+            "early_series": 40,
+            "early_last_frame": "2013-04-21T07:05:49",
+            "later_series": 314,
+            "excluded_at_boundary": 1
+          },
+          {
+            "camera": "320",
+            "early_series": 40,
+            "early_last_frame": "2013-05-17T05:51:15",
+            "later_series": 74,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "40",
+            "early_series": 16,
+            "early_last_frame": "2013-07-28T10:32:34",
+            "later_series": 0,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "57",
+            "early_series": 40,
+            "early_last_frame": "2013-05-04T05:41:59",
+            "later_series": 156,
+            "excluded_at_boundary": 1
+          },
+          {
+            "camera": "66",
+            "early_series": 40,
+            "early_last_frame": "2013-08-06T13:46:01",
+            "later_series": 101,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "79",
+            "early_series": 40,
+            "early_last_frame": "2013-06-05T14:12:07",
+            "later_series": 59,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "81",
+            "early_series": 29,
+            "early_last_frame": "2014-08-31T15:08:00",
+            "later_series": 0,
+            "excluded_at_boundary": 0
+          }
+        ]
+      },
+      "test": {
+        "eligible_by_minimum": {
+          "50": 15,
+          "100": 12
+        },
+        "cameras": [
+          {
+            "camera": "101",
+            "early_series": 40,
+            "early_last_frame": "2013-04-27T17:24:10",
+            "later_series": 399,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "104",
+            "early_series": 23,
+            "early_last_frame": "2015-02-24T10:51:40",
+            "later_series": 0,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "115",
+            "early_series": 30,
+            "early_last_frame": "2015-02-21T10:33:43",
+            "later_series": 0,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "120",
+            "early_series": 40,
+            "early_last_frame": "2013-05-13T01:24:04",
+            "later_series": 336,
+            "excluded_at_boundary": 1
+          },
+          {
+            "camera": "125",
+            "early_series": 40,
+            "early_last_frame": "2015-02-17T17:23:22",
+            "later_series": 28,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "127",
+            "early_series": 40,
+            "early_last_frame": "2014-06-28T06:25:01",
+            "later_series": 4,
+            "excluded_at_boundary": 1
+          },
+          {
+            "camera": "146",
+            "early_series": 27,
+            "early_last_frame": "2013-03-13T06:52:09",
+            "later_series": 0,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "156",
+            "early_series": 40,
+            "early_last_frame": "2014-06-04T16:33:04",
+            "later_series": 0,
+            "excluded_at_boundary": 34
+          },
+          {
+            "camera": "163",
+            "early_series": 40,
+            "early_last_frame": "2015-02-12T11:54:56",
+            "later_series": 46,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "169",
+            "early_series": 34,
+            "early_last_frame": "2013-01-31T19:28:53",
+            "later_series": 0,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "176",
+            "early_series": 10,
+            "early_last_frame": "2013-04-30T22:35:00",
+            "later_series": 0,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "184",
+            "early_series": 31,
+            "early_last_frame": "2015-02-23T09:04:07",
+            "later_series": 0,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "187",
+            "early_series": 40,
+            "early_last_frame": "2013-01-21T10:34:58",
+            "later_series": 1692,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "188",
+            "early_series": 40,
+            "early_last_frame": "2013-02-02T13:12:45",
+            "later_series": 496,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "191",
+            "early_series": 40,
+            "early_last_frame": "2013-06-30T16:22:57",
+            "later_series": 12,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "193",
+            "early_series": 23,
+            "early_last_frame": "2013-04-26T14:40:00",
+            "later_series": 0,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "207",
+            "early_series": 3,
+            "early_last_frame": "2013-04-30T20:24:00",
+            "later_series": 0,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "21",
+            "early_series": 7,
+            "early_last_frame": "2013-04-30T20:10:00",
+            "later_series": 0,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "237",
+            "early_series": 17,
+            "early_last_frame": "2014-09-02T06:56:03",
+            "later_series": 0,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "24",
+            "early_series": 40,
+            "early_last_frame": "2015-02-08T07:46:12",
+            "later_series": 24,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "240",
+            "early_series": 38,
+            "early_last_frame": "2013-07-04T19:21:00",
+            "later_series": 0,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "241",
+            "early_series": 10,
+            "early_last_frame": "2013-03-12T13:43:53",
+            "later_series": 0,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "245",
+            "early_series": 40,
+            "early_last_frame": "2013-03-25T10:03:25",
+            "later_series": 139,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "263",
+            "early_series": 31,
+            "early_last_frame": "2013-07-20T09:13:11",
+            "later_series": 0,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "268",
+            "early_series": 15,
+            "early_last_frame": "2013-03-16T20:51:22",
+            "later_series": 0,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "270",
+            "early_series": 40,
+            "early_last_frame": "2013-04-30T09:25:48",
+            "later_series": 422,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "280",
+            "early_series": 2,
+            "early_last_frame": "2013-02-19T00:55:13",
+            "later_series": 0,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "282",
+            "early_series": 3,
+            "early_last_frame": "2015-02-08T15:15:20",
+            "later_series": 0,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "287",
+            "early_series": 40,
+            "early_last_frame": "2013-01-22T08:02:24",
+            "later_series": 105,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "288",
+            "early_series": 40,
+            "early_last_frame": "2013-02-19T10:32:11",
+            "later_series": 895,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "289",
+            "early_series": 40,
+            "early_last_frame": "2013-04-30T07:27:10",
+            "later_series": 65,
+            "excluded_at_boundary": 1
+          },
+          {
+            "camera": "29",
+            "early_series": 23,
+            "early_last_frame": "2013-07-31T03:39:00",
+            "later_series": 0,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "301",
+            "early_series": 40,
+            "early_last_frame": "2013-04-21T23:15:06",
+            "later_series": 212,
+            "excluded_at_boundary": 1
+          },
+          {
+            "camera": "302",
+            "early_series": 8,
+            "early_last_frame": "2013-03-12T11:42:52",
+            "later_series": 0,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "311",
+            "early_series": 40,
+            "early_last_frame": "2013-04-27T10:44:10",
+            "later_series": 221,
+            "excluded_at_boundary": 2
+          },
+          {
+            "camera": "315",
+            "early_series": 15,
+            "early_last_frame": "2015-02-26T07:26:20",
+            "later_series": 0,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "49",
+            "early_series": 40,
+            "early_last_frame": "2013-06-28T08:15:43",
+            "later_series": 44,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "56",
+            "early_series": 40,
+            "early_last_frame": "2013-02-05T21:48:23",
+            "later_series": 19,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "58",
+            "early_series": 40,
+            "early_last_frame": "2013-08-21T06:24:01",
+            "later_series": 36,
+            "excluded_at_boundary": 1
+          },
+          {
+            "camera": "59",
+            "early_series": 40,
+            "early_last_frame": "2013-02-24T11:37:54",
+            "later_series": 59,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "62",
+            "early_series": 22,
+            "early_last_frame": "2013-03-13T11:29:55",
+            "later_series": 0,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "69",
+            "early_series": 40,
+            "early_last_frame": "2013-02-20T03:11:25",
+            "later_series": 59,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "7",
+            "early_series": 15,
+            "early_last_frame": "2013-07-17T10:39:55",
+            "later_series": 0,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "73",
+            "early_series": 40,
+            "early_last_frame": "2013-01-23T13:53:45",
+            "later_series": 107,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "76",
+            "early_series": 6,
+            "early_last_frame": "2013-02-09T13:26:24",
+            "later_series": 0,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "78",
+            "early_series": 40,
+            "early_last_frame": "2015-02-17T09:47:25",
+            "later_series": 32,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "86",
+            "early_series": 19,
+            "early_last_frame": "2013-03-14T02:49:48",
+            "later_series": 0,
+            "excluded_at_boundary": 0
+          },
+          {
+            "camera": "95",
+            "early_series": 40,
+            "early_last_frame": "2013-07-30T17:32:00",
+            "later_series": 111,
+            "excluded_at_boundary": 0
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "version": "0.1",
+  "archive_sha256": "05c872f46eee44315f79bc90f4098c69ae3799a2b95116db02292ea1b4e370d2",
+  "encoder_weights": "mobilenet_v3_small-047dcff4.pth",
+  "encoder_weights_sha256": "047dcff4addef86ea5bc2eff13c9614dc11f47ab1160d0a71a25e7db994f4e1f",
+  "source_series_per_class_per_camera": 8,
+  "development_cameras": 10,
+  "candidate_series_per_camera": 40,
+  "minimum_later_series": 50,
+  "annotation_budget": 20,
+  "review_fraction": 0.5,
+  "max_frames_per_series": 3,
+  "image_size": 192,
+  "target_fit_weight_share": 0.25,
+  "random_seeds": [1101, 1102, 1103, 1104, 1105, 1106, 1107, 1108, 1109, 1110]
+}

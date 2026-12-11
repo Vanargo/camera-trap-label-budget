@@ -1,0 +1,6 @@
+Data source: Wildlife Conservation Society, via iWildCam and iWildCam-WILDS v2.
+Transformation: the evaluation selects sequence and camera identifiers, converts the source labels to binary animal-presence labels, and adds predictions and metrics.
+Agreement: Community Data License Agreement – Permissive – Version 1.0 (CDLA-Permissive-1.0).
+Agreement text: https://spdx.org/licenses/CDLA-Permissive-1.0.html
+Source archive: https://huggingface.co/datasets/pangwei/wilds-iwildcam
+Citations and scope: README.md in this directory.
